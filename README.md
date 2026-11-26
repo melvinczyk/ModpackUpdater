@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/logo.gif" alt="GroidPack Updater" width="600"></p>
+
 # GroidPack Updater
 
 Keeps your Minecraft modpack folders identical to the server. Worlds, screenshots and settings are never touched.
